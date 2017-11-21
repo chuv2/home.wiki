@@ -22,7 +22,7 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 
 2. Item 7
 
-### Code:
+## Code:
 ```
 1. Item 1
 
@@ -44,3 +44,8 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 
 2. Item 7
 ```
+
+## Other Git Wiki vs MDWiki differences:
+* Git Wiki is case-specific.
+* Git Wiki requires a space after the pound sign for headings: `## Title`
+* Git Wiki sometimes requires an extra carriage return where MDWiki does not.
