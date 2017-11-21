@@ -49,3 +49,26 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 * Git Wiki is case-specific.
 * Git Wiki requires a space after the pound sign for headings: `## Title`
 * Git Wiki sometimes requires an extra carriage return where MDWiki does not.
+
+## General MDWiki syntax:
+# H1
+## H2
+### H3
+#### H4 ... and so on
+
+**bold**
+*italics*
+~~strikethrough~~
+_*bold and italics*_
+There is no way to underline text.
+
+> Quote block
+
+To write `inline code` text
+
+```Code block
+   with any formatting```
+
+[Link Text](https://pages.github.com/)
+
+Emojis: :koala::hamster:
