@@ -1,0 +1,23 @@
+For reasons unknown to me, Git Wiki's syntax is slightly different from regular MDWiki syntax.
+
+## Lists
+
+1. Item 1
+
+    a. Item 2: Must have an extra line break in between 1 and a. Must have four spaces before 'a'. Must be labelled 'a', not '1' or 'i'.
+
+    b. Item 3
+
+      1. Item 4: Must have a total of six spaces before '1'. Must be labelled '1', not 'a' or 'i', even though it shows as 'i'.
+      2. Item 5
+
+          1. Item 6: Must have a total of ten spaces before '1'. Labeling this either 'a' or '1' will display as 'a'. Labeling this 'i' will display as i.
+          2. Item 7
+
+              1. Item 8: Must have a total of 14 spaces before 'i'. Labeling this either 'a' or '1' will display as 'a'. Labeling this 'i' will display as i. Using 'a' or 'i' will not indent the paragraph after the bullet point. Only using '1' will correctly show the text as indented after the bullet point.
+
+              2. Item 9: As you can see, the key to nesting is to continue adding spaces before your bullet point until it works the way you want ... :(. As you can see, the number of spaces is inconsistent. Sometimes it is in increments of two; sometimes it is in increments of 4.
+
+    c. Item 6
+
+2. Item 7
