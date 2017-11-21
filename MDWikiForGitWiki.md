@@ -100,10 +100,10 @@ There is no way to underline text.
 
 To write `inline code` text
 
-  ``` 
-    Code block
-       with any formatting
-  ``` 
+Use triple backticks:``` 
+Code block
+   with any formatting
+Use triple backticks:``` 
 
 [Link Text](https://pages.github.com/)
 
