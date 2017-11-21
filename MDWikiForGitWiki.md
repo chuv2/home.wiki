@@ -22,12 +22,8 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 
 2. Item 7
 
-Code:
+#### Code:
 ```
-Git Wiki's syntax is slightly different from regular MDWiki syntax.
-
-## Lists
-
 1. Item 1
 
     a. Item 2: Must have an extra line break in between 1 and a. Must have four spaces before 'a'. Must be labelled 'a', not '1' or 'i'.
