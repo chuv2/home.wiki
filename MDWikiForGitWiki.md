@@ -57,9 +57,13 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 #### H4 ... and so on
 
 **bold**
+
 *italics*
+
 ~~strikethrough~~
+
 _*bold and italics*_
+
 There is no way to underline text.
 
 > Quote block
@@ -68,7 +72,8 @@ To write `inline code` text
 
 ```
 Code block
-   with any formatting```
+   with any formatting
+```
 
 [Link Text](https://pages.github.com/)
 
