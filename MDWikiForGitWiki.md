@@ -1,6 +1,6 @@
 Git Wiki's syntax is slightly different from regular MDWiki syntax.
 
-## Lists
+## Lists (see below for code)
 
 1. Item 1
 
@@ -50,7 +50,7 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 * Git Wiki requires a space after the pound sign for headings: `## Title`
 * Git Wiki sometimes requires an extra carriage return where MDWiki does not.
 
-## General MDWiki syntax:
+## General MDWiki syntax (see below for code):
 # H1
 ## H2
 ### H3
