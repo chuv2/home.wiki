@@ -22,7 +22,7 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 
 2. Item 7
 
-#### Code:
+#### :exclamation: Code :exclamation: :
 ```
 1. Item 1
 
@@ -79,7 +79,7 @@ Code block
 
 Emojis: :koala::hamster: [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
 
-#### Code:
+#### :exclamation: Code :exclamation: :
 ```
 # H1
 ## H2
@@ -100,10 +100,10 @@ There is no way to underline text.
 
 To write `inline code` text
 
-```
+\`\`\`
 Code block
    with any formatting
-```
+\`\`\`
 
 [Link Text](https://pages.github.com/)
 
