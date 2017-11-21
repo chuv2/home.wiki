@@ -22,7 +22,7 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 
 2. Item 7
 
-## Code:
+#### Code:
 ```
 1. Item 1
 
