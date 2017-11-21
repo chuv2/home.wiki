@@ -100,7 +100,7 @@ There is no way to underline text.
 
 To write `inline code` text
 
-\```
+```
 Code block
    with any formatting
 \```
