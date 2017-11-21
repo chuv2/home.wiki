@@ -45,6 +45,47 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 2. Item 7
 ```
 
+For some reason, if you use a code block in between ordered list items, you must indent each line of the code block the same amount as the ordered list item. Otherwise, the rest of your page will be code blocked:
+
+1. List item 0
+
+    a. List item 1
+
+    ```
+    code block line 1
+    code block line 2
+    ```
+
+    b. List item 2
+
+    ```
+    code block line 1
+    code block line 2
+    ```
+
+    c.	List item 3
+
+#### :exclamation: Code :exclamation: :
+```
+1. List item 0
+
+    a. List item 1
+
+    ```
+    code block line 1
+    code block line 2
+    ```
+
+    b. List item 2
+
+    ```
+    code block line 1
+    code block line 2
+    ```
+
+    c.	List item 3
+```
+
 ## Other Git Wiki vs MDWiki differences:
 * Git Wiki is case-specific.
 * Git Wiki requires a space after the pound sign for headings: `## Title`
