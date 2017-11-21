@@ -1,4 +1,4 @@
-For reasons unknown to me, Git Wiki's syntax is slightly different from regular MDWiki syntax.
+Git Wiki's syntax is slightly different from regular MDWiki syntax.
 
 ## Lists
 
@@ -11,7 +11,7 @@ For reasons unknown to me, Git Wiki's syntax is slightly different from regular 
       1. Item 4: Must have a total of six spaces before '1'. Must be labelled '1', not 'a' or 'i', even though it shows as 'i'.
       2. Item 5
 
-          1. Item 6: Must have a total of ten spaces before '1'. Labeling this either 'a' or '1' will display as 'a'. Labeling this 'i' will display as i.
+          1. Item 6: Must have a total of ten spaces before '1'. NOT EIGHT - don't be silly, why use consistent factors? Labeling this either 'a' or '1' will display as 'a'. Labeling this 'i' will display as i.
           2. Item 7
 
               1. Item 8: Must have a total of 14 spaces before 'i'. Labeling this either 'a' or '1' will display as 'a'. Labeling this 'i' will display as i. Using 'a' or 'i' will not indent the paragraph after the bullet point. Only using '1' will correctly show the text as indented after the bullet point.
