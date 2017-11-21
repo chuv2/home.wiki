@@ -77,4 +77,35 @@ Code block
 
 [Link Text](https://pages.github.com/)
 
-Emojis: :koala::hamster:
+Emojis: :koala::hamster: [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
+
+#### Code:
+```
+# H1
+## H2
+### H3
+#### H4 ... and so on
+
+**bold**
+
+*italics*
+
+~~strikethrough~~
+
+_*bold and italics*_
+
+There is no way to underline text.
+
+> Quote block
+
+To write `inline code` text
+
+```
+Code block
+   with any formatting
+```
+
+[Link Text](https://pages.github.com/)
+
+Emojis: :koala::hamster: [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
+```
