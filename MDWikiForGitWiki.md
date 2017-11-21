@@ -16,7 +16,7 @@ Git Wiki's syntax is slightly different from regular MDWiki syntax.
 
               1. Item 8: Must have a total of 14 spaces before 'i'. Labeling this either 'a' or '1' will display as 'a'. Labeling this 'i' will display as i. Using 'a' or 'i' will not indent the paragraph after the bullet point. Only using '1' will correctly show the text as indented after the bullet point.
 
-              2. Item 9: As you can see, the key to nesting is to continue adding spaces before your bullet point until it works the way you want ... :(. As you can see, the number of spaces is inconsistent. Sometimes it is in increments of two; sometimes it is in increments of 4.
+              2. Item 9: As you can see, the key to nesting is to continue adding spaces before your bullet point until it works the way you want ... :(. As you can see, the number of spaces is inconsistent. Sometimes it is in increments of 2; sometimes it is in increments of 4.
 
     c. Item 6
 
