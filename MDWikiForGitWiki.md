@@ -122,7 +122,7 @@ Code block
 
 Emojis: :koala::hamster: [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
 
-![alt text](mdwikiimage.jpg)
+![alt text](gitwikiimage.jpg)
 
 
 Tables:
