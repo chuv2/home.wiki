@@ -122,6 +122,8 @@ Code block
 
 Emojis: :koala::hamster: [Emoji Cheat Sheet](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
 
+Images:
+
 ![alt text](gitwikiimage.jpg)
 
 
@@ -170,7 +172,7 @@ Emojis:
 
 Images:
 
-![alt text](mdwikiimage.jpg)
+![alt text](gitwikiimage.jpg)
 
 Tables:
 Colons can be used to align columns.
