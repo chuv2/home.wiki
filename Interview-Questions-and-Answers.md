@@ -1,8 +1,11 @@
 *Abstract vs. Interface*
+* An abstract method is a method that is declared without an implementation, e.g.:
+`abstract void moveTo(double deltaX, double deltaY);`
 * Interfaces can have only abstract methods. Abstract classes can have abstract and non-abstract methods.
 * An abstract class can provide the implementation of the interface. An interface can't provide the implementation of abstract class. 
 * Interface: "implements", abstract class: "extends"
 * An interface can extend another Java interface only. An abstract class can extend another Java class and implement multiple Java interfaces.
+* For an abstract class, there eventually has to be a subclass that actually implements the abstract method
 
 ```
 abstract class Shape  
