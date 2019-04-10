@@ -158,6 +158,7 @@ Consider using interfaces if any of these statements apply to your situation:
 * You can't extend two different classes at the same time. Rather, use a single class to extend from, and implement multiple interfaces at once to include additional functionality. (Because it would not know which abstract class parent's implementation to use if there were conflicts)
 
 **Static vs Final**
+
 A `static` variable means there is only one copy of the variable in memory. Static fields are fields that do not belong to any particular instance of a class.
 A static variable is still a variable (can change).
 A static method can be called as ClassName.staticMethodName() - does not need an instance of ClassName().
@@ -165,10 +166,15 @@ A static method can be called as ClassName.staticMethodName() - does not need an
 The `final` keyword just means the value can't be changed. Without final, any object can change the value of the variable.
 
 **Polymorphism**
+
+```
 public interface Vegetarian{}
 public class Animal{}
 public class Deer extends Animal implements Vegetarian{}
+```
+
 Now, the Deer class is considered to be polymorphic since this has multiple inheritance. Following are true for the above examples −
+
 
 A Deer IS-A Animal
 A Deer IS-A Vegetarian
