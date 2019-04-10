@@ -155,4 +155,4 @@ Consider using interfaces if any of these statements apply to your situation:
 * You want to specify the behavior of a particular data type, but not concerned about who implements its behavior.
 * You want to take advantage of multiple inheritance of type.
 
-* You can't extend two different classes at the same time. Rather, use a single class to extend from, and implement multiple interfaces at once to include additional functionality. 
+* You can't extend two different classes at the same time. Rather, use a single class to extend from, and implement multiple interfaces at once to include additional functionality. (Because it would not know which abstract class parent's implementation to use if there were conflicts)
